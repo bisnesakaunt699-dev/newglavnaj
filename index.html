@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Музыкальный сайт</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:white;
+text-align:center;
+
+background: linear-gradient(-45deg,#ff512f,#dd2476,#1d2b64,#f8cdda);
+background-size:400% 400%;
+animation: gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+@keyframes bgmove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+header{
+font-size:40px;
+padding:30px;
+background:rgba(0,0,0,0.6);
+}
+
+.container{
+width:600px;
+margin:auto;
+margin-top:40px;
+}
+
+.track{
+background:rgba(0,0,0,0.6);
+padding:20px;
+margin:20px;
+border-radius:15px;
+transition:0.3s;
+}
+
+/* небольшая анимация карточек */
+.track:hover{
+transform:scale(1.05);
+background:rgba(0,0,0,0.8);
+}
+
+audio{
+width:100%;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Музыкальный сайт
+</header>
+
+<div class="container">
+
+<div class="track">
+<h3>Tek sende</h3>
+<audio controls>
+<source src="muz1.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<div class="track">
+<h3>Хаттарым </h3>
+<audio controls>
+<source src="muz2.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<div class="track">
+<h3>Ne kerek?</h3>
+<audio controls>
+<source src="muz3.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<div class="track">
+<h3>Sormandai</h3>
+<audio controls>
+<source src="muz4.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+</div>
+
+</body>
+</html>
